@@ -14,5 +14,7 @@ This wiki is used to track practices for knesset-ui project.
   * [Early design](https://drive.google.com/open?id=1rX9h4hTrRgX1YoCHWlI4ULoQXgnyVCAi)
 * [oknesset website](https://oknesset.org)
 * All [hasadna projects](http://www.hasadna.org.il/projects-2/)
-
+* Inspiration:
+  * [OpenBudget](https://github.com/OpenBudget)
+  * [budgetkey-data-pipelines](https://github.com/OpenBudget/budgetkey-data-pipelines)
 See the list at right for the current pages.
